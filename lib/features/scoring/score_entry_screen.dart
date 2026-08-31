@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import '../../core/services/mastery_service.dart';
 import '../../core/services/revision_engine.dart';
 import '../../data/models/performance_record.dart';
+import '../../data/models/revision_schedule.dart';
 import '../../data/models/subject.dart';
 import '../../data/models/subtopic.dart';
 import '../../data/models/topic.dart';
